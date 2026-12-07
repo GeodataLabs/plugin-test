@@ -1,0 +1,16 @@
+name: earthbrowser-plugin
+on:
+  push:
+    tags: ["v*"]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  plugin:
+    permissions:
+      contents: read
+      id-token: write
+      attestations: write
+    uses: GeodataLabs/earthbrowser-plugin-sdk/.github/workflows/build.yml@v2
+    with:
+      path: .
