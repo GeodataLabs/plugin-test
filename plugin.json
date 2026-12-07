@@ -1,7 +1,7 @@
 {
   "id": "io.github.geodatalabs.plugin-test",
   "name": "Pipeline Test",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "apiVersion": 1,
   "module": "rust",
   "author": { "name": "Geodata Labs", "url": "https://earthbrowser.com" },
